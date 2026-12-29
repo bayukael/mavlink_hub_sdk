@@ -140,3 +140,7 @@ See [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) for the full plugin-authoring
 ## Repository status
 
 This repository currently ships the SDK code and its packaging only: `include/`, `src/`, `test/`, and the CMake build. This README and `docs/ARCHITECTURE.md` are the repository's documentation.
+
+## License
+
+This repository is released under the BSD 3-Clause License (SPDX: `BSD-3-Clause`). The full terms are in [`LICENSE`](./LICENSE).
